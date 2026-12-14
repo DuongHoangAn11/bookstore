@@ -15,7 +15,6 @@ $books = $stmt->fetchAll(PDO::FETCH_ASSOC);
 <head>
     <meta charset="UTF-8">
     <title>Bookstore - Cửa hàng sách</title>
-    <div>Code 2proJ</div>
     <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
