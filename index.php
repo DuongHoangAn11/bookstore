@@ -15,13 +15,13 @@ $books = $stmt->fetchAll(PDO::FETCH_ASSOC);
 <head>
     <meta charset="UTF-8">
     <title>Bookstore - Cửa hàng sách</title>
-    <div>Code 2proJ ==> Dãy 2</div>
     <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 
 <header>
     <h1>BOOKSTORE</h1>
+    <div>Code 2proJ ==> Dãy 2</div>
     <nav>
         <a href="index.php">Trang chủ</a>
         <a href="admin/login.php">Quản trị</a>
